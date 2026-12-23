@@ -63,9 +63,12 @@ Practice project from the Reproducible and Open Science lessons.
 ## Get the data
 
     pixi exec python scripts/download_data.py
+<<<<<<< HEAD
 
 ## Get the data
 
     pixi exec python scripts/download_data.py
 
 Practice project from the Reproducible and Open Science lessons.
+=======
+>>>>>>> 09581a58509645fadbd31790031cfb000f243248
