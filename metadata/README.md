@@ -11,3 +11,5 @@ Typical files:
 - `README.md` (this file): a data dictionary that explains every column.
 
 The reads were trimmed and subsampled by Data Carpentry.
+
+The reads were trimmed and subsampled by Data Carpentry.
